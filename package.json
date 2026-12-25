@@ -1,0 +1,31 @@
+{
+  "name": "crisp-n-crunch-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "vite-project",
+    "vite-project/server"
+  ],
+  "scripts": {
+    "dev": "node vite-project/server/server.js",
+    "build:frontend": "npm --prefix vite-project run build",
+    "build": "npm --prefix vite-project run build",
+    "start": "node vite-project/server/server.js",
+    "lint": "node --check vite-project/server/server.js && npm --prefix vite-project run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "lucide-react": "^1.96.0",
+    "react-dom": "^19.2.6",
+    "react-router": "^7.15.1",
+    "tailwindcss": "^4.3.0",
+    "vite-plugin-pwa": "^2.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "vite": "^8.0.13"
+  }
+}
