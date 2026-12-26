@@ -1,5 +1,5 @@
 {
-  "name": "crisp-n-crunch-workspace",
+  "name": "fieldsec-workspace",
   "version": "1.0.0",
   "private": true,
   "workspaces": [
@@ -20,7 +20,6 @@
     "@tailwindcss/vite": "^4.3.0",
     "lucide-react": "^1.96.0",
     "react-dom": "^19.2.6",
-    "react-router": "^7.15.1",
     "tailwindcss": "^4.3.0",
     "vite-plugin-pwa": "^2.0.0"
   },
